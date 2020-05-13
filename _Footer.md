@@ -1,1 +1,1 @@
-Mobius Team (c) 2020
+Mobius Team © 2020
