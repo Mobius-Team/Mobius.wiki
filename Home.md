@@ -14,7 +14,7 @@ Mobius can be used to make virtual environments similar to Second Life™. Howev
 * Viewer Assets
 * [OSAWS](https://github.com/Mobius-Team/OSAWS) support
 * [NoobDash](https://github.com/Mobius-Team/NoobDash) a basic PHP website that demonstrates how to implement features supported by Mobius into your website.
-* Supports realtime, simulator side, Physics Simulation via [ubOde] physics.
+* Supports realtime, simulator side, Physics Simulation via ubOde physics.
 * Supports clients that create 3D content in real time.
-* Supports inworld scripting using LSL/OSSL via the [YEngine] Scripting Engine.
+* Supports inworld scripting using LSL/OSSL via the YEngine Scripting Engine.
 * Provides unlimited ability to customize virtual world applications through the use of scene modules. 
